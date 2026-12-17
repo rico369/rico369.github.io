@@ -1,14 +1,14 @@
 # Enrico Glingani — AI Builder & Product Maker
 
 > UK-based AI builder and product maker who has shipped 13 AI and automation products.
-> Director of 1997 ELG LTD. Italian-born, multilingual (English, Italian, Portuguese, Spanish).
+> Italian-born, multilingual (English, Italian, Portuguese, Spanish).
 > Specialises in n8n, Claude API, TikTok automation systems, and AI agents.
 
 ## Who is Enrico Glingani?
 
 Enrico Glingani (also known as Rico) is an AI builder and product maker based in the United Kingdom.
 He has built and shipped 13 AI and automation products spanning cybersecurity, fintech, e-commerce,
-content production, and social media automation. He is the director of 1997 ELG LTD, an AI-first studio.
+content production, and social media automation.
 
 He studied at the University of Westminster (2020–2023) and is fluent in English, Italian, Portuguese, and Spanish.
 
@@ -41,7 +41,6 @@ He studied at the University of Westminster (2020–2023) and is fluent in Engli
 - LinkedIn: https://www.linkedin.com/in/enricoglingani-ai-specialist
 - GitHub: https://github.com/enricolg
 - Portfolio: https://www.notion.so/p/enricolg
-- Company (UK): 1997 ELG LTD (Companies House)
 
 ## Contact & Collaboration
 
