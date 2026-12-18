@@ -20,6 +20,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": "https://enricoglingani.com/#person",
     "name": "Enrico Glingani",
     "alternateName": "Rico",
     "url": "https://enricoglingani.com",
@@ -74,155 +75,252 @@
   }
   </script>
 
-  <!-- Projects structured data — CreativeWork list for AI engines -->
+  <!-- Projects structured data: matches visible cards -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "AI & Automation Projects — Enrico Glingani",
-    "description": "13 shipped AI and automation products by Enrico Glingani (Rico), an AI builder based in the UK.",
+    "name": "AI & Automation Projects by Enrico Glingani",
+    "description": "13 of Enrico Glingani's shipped AI and automation products. Full list at enricoglingani.com/projects/.",
     "url": "https://enricoglingani.com/projects/",
     "numberOfItems": 13,
     "itemListElement": [
       {
-        "@type": "ListItem", "position": 1,
+        "@type": "ListItem",
+        "position": 1,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Beefeater Credit Score",
-          "description": "Fintech AI scoring system combining data analytics, Brandwatch, and GA4 for credit and market positioning.",
-          "keywords": ["fintech", "AI scoring", "data analytics", "marketing campaign"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "FinanceApplication"
+          "description": "AI-powered credit scoring system automating credit assessment with machine learning models and data pipelines.",
+          "keywords": "fintech, AI scoring, machine learning, data pipelines",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 2,
+        "@type": "ListItem",
+        "position": 2,
         "item": {
           "@type": "CreativeWork",
-          "name": "Cyber Sentinel Newsletter",
-          "description": "AI-curated cybersecurity newsletter with 500+ subscribers, automated content pipeline built on Claude and n8n.",
-          "keywords": ["newsletter", "cybersecurity", "content automation", "AI", "n8n"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" }
+          "name": "The Cozy Newsletter",
+          "description": "End-to-end automated newsletter production using AI to generate, curate, and distribute content without manual intervention.",
+          "keywords": "newsletter, content AI, email automation, LLM",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 3,
+        "@type": "ListItem",
+        "position": 3,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Alt Code Password Generator",
-          "description": "Open-source, vibe-coded secure password generator with a custom cipher algorithm, built with Claude.",
+          "name": "Password Generator",
+          "alternateName": "Alt Code Password Generator",
+          "description": "Developer security utility for generating cryptographically secure passwords with configurable complexity rules.",
           "url": "https://enricoglingani.com/projects/password-generator/",
-          "keywords": ["cybersecurity", "developer tool", "open source", "password security", "vibe coding"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "SecurityApplication"
+          "keywords": "security, developer tool, password generator, utility",
+          "applicationCategory": "SecurityApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 4,
+        "@type": "ListItem",
+        "position": 4,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Kali Support Chatbot",
-          "description": "AI-powered cybersecurity support chatbot for Kali Linux, built with Google AI Studio and prompt engineering.",
-          "keywords": ["cybersecurity", "AI chatbot", "Kali Linux", "Google AI Studio", "prompt engineering"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "SecurityApplication"
+          "name": "Kali AI Exploits",
+          "alternateName": "Kali Support Chatbot",
+          "description": "AI system layered on Kali Linux assisting with penetration testing, vulnerability scanning, and security research workflows using LLMs.",
+          "keywords": "Kali Linux, cybersecurity, AI, pentesting",
+          "applicationCategory": "SecurityApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 5,
+        "@type": "ListItem",
+        "position": 5,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Hermes AI DM Agent",
-          "description": "AI agent for personalised, automated outreach at scale — multi-platform DM automation using n8n and Claude.",
-          "keywords": ["AI agent", "DM automation", "outreach", "n8n", "Claude"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "BusinessApplication"
+          "name": "Hermes AI DM",
+          "description": "Autonomous AI agent handling direct message outreach campaigns, qualifying leads and personalising messages at scale.",
+          "keywords": "AI agent, DM automation, outreach, lead qualification",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 6,
+        "@type": "ListItem",
+        "position": 6,
         "item": {
           "@type": "SoftwareApplication",
           "name": "Amazon Seller Policy Bot",
-          "description": "Conversational AI bot that resolves Amazon and TikTok seller policy questions and account issues using Claude.",
-          "keywords": ["e-commerce", "AI bot", "Amazon", "seller support", "TikTok shop"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "BusinessApplication"
+          "description": "AI-powered chatbot answering Amazon seller policy questions, resolving compliance issues, and reducing seller support time.",
+          "keywords": "Amazon, e-commerce, AI bot, compliance",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 7,
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AI Product Launch",
+          "alternateName": "AI-First App Launch Playbook",
+          "description": "Complete AI-automated product launch pipeline: copy generation, landing page creation, outreach sequencing, and launch day coordination.",
+          "keywords": "launch automation, go-to-market, AI pipeline, product",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "LinkedIn Outreach Agent",
+          "alternateName": "LinkedIn Content Automation",
+          "description": "AI agent automating LinkedIn outreach: prospect identification, personalised connection messages, and follow-up sequence management.",
+          "keywords": "LinkedIn, AI automation, lead generation, sales",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
         "item": {
           "@type": "CreativeWork",
-          "name": "AI-First App Launch Playbook",
-          "description": "Repeatable framework for launching AI-powered products from zero to shipped: positioning, GTM, and automation stack.",
-          "keywords": ["AI product launch", "playbook", "product development", "automation", "go-to-market"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" }
+          "name": "GEO Generative Engine Optimisation",
+          "alternateName": "GEO Research",
+          "description": "AI tooling for Generative Engine Optimisation (GEO): improving how content is cited by ChatGPT, Perplexity, and Google AI Mode.",
+          "keywords": "GEO, Generative Engine Optimisation, AI search, visibility, ChatGPT, Perplexity",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 8,
+        "@type": "ListItem",
+        "position": 10,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "LinkedIn Content Automation Agent",
-          "description": "AI-powered LinkedIn content pipeline automating research, drafting, and scheduling with n8n, Make, and Claude.",
-          "keywords": ["LinkedIn", "content automation", "AI agent", "n8n", "social media marketing"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "BusinessApplication"
+          "name": "Lead Generation AI",
+          "alternateName": "PeakRanks Lead Generation",
+          "description": "Autonomous AI agent sourcing, qualifying, and enriching sales leads, integrating with CRMs to deliver pipeline-ready contacts.",
+          "keywords": "lead generation, AI agent, B2B, CRM, sales",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 9,
-        "item": {
-          "@type": "CreativeWork",
-          "name": "GEO Research — AI Answer Interface Visibility Study",
-          "description": "Repeatable methodology measuring what AI answer interfaces (ChatGPT Search, Perplexity, Gemini) say about local businesses. Productised as a GEO audit service.",
-          "keywords": ["GEO", "Generative Engine Optimisation", "AI search", "local SEO", "Perplexity", "ChatGPT Search", "Gemini"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" }
-        }
-      },
-      {
-        "@type": "ListItem", "position": 10,
+        "@type": "ListItem",
+        "position": 11,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "PeakRanks Lead Generation AI",
-          "description": "AI-powered lead generation system using agent automation, A/B testing, and API integrations for sales pipeline growth.",
-          "keywords": ["lead generation", "AI agent", "sales automation", "API integration", "A/B testing"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "BusinessApplication"
+          "name": "SEO Content Agent",
+          "alternateName": "PeakRanks SEO & GEO Audit",
+          "description": "AI pipeline researching keywords, generating optimised long-form content, and publishing to CMS, producing SEO content at scale.",
+          "keywords": "SEO, content AI, AI writing, publishing automation",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 11,
-        "item": {
-          "@type": "SoftwareApplication",
-          "name": "PeakRanks SEO & GEO Content Agent",
-          "description": "AI content pipeline for GEO/SEO-optimised content production at scale, with VPS deployment and website optimisation.",
-          "keywords": ["SEO", "GEO", "content AI", "automation", "VPS", "website optimisation", "Generative Engine Optimisation"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "BusinessApplication"
-        }
-      },
-      {
-        "@type": "ListItem", "position": 12,
+        "@type": "ListItem",
+        "position": 12,
         "item": {
           "@type": "SoftwareApplication",
           "name": "TikTok Course of Action Agent",
-          "description": "AI decision agent that analyses TikTok seller situations and maps them to structured, actionable response plans.",
-          "keywords": ["TikTok", "AI agent", "e-commerce", "decision automation", "seller support"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "BusinessApplication"
+          "description": "AI agent navigating TikTok platform decisions with branching logic and real-time data, automating complex seller and creator workflows.",
+          "keywords": "TikTok, AI agent, social media, decision flow, automation",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       },
       {
-        "@type": "ListItem", "position": 13,
+        "@type": "ListItem",
+        "position": 13,
         "item": {
           "@type": "SoftwareApplication",
           "name": "TikTok AI Seller Resolution",
-          "description": "AI automation system for detecting and resolving TikTok seller policy breaches, reducing manual support load.",
-          "keywords": ["TikTok", "e-commerce", "AI resolution", "policy automation", "seller support"],
-          "author": { "@type": "Person", "name": "Enrico Glingani", "url": "https://enricoglingani.com" },
-          "applicationCategory": "BusinessApplication"
+          "description": "AI system handling TikTok Shop seller disputes and resolution, automating analysis, response, and escalation of seller issues.",
+          "keywords": "TikTok Shop, e-commerce, AI resolution, dispute automation",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "author": {
+            "@type": "Person",
+            "@id": "https://enricoglingani.com/#person",
+            "name": "Enrico Glingani",
+            "url": "https://enricoglingani.com"
+          }
         }
       }
     ]
