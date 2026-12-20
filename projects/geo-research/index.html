@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GEO Research: How AI Answer Interfaces Surface Local Businesses — Enrico Glingani</title>
+  <meta name="description" content="A repeatable research method measuring what ChatGPT Search, Perplexity and Gemini say about local businesses, with frozen prompts and dated evidence. By Enrico Glingani.">
+  <meta name="author" content="Enrico Glingani">
+  <link rel="canonical" href="https://enricoglingani.com/projects/geo-research/">
+  <meta name="last-modified" content="2026-12-20">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="GEO Research: How AI Answer Interfaces Surface Local Businesses — Enrico Glingani">
+  <meta property="og:description" content="A repeatable research method measuring what ChatGPT Search, Perplexity and Gemini say about local businesses, with frozen prompts and dated evidence. By Enrico Glingani.">
+  <meta property="og:url" content="https://enricoglingani.com/projects/geo-research/">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="https://enricoglingani.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Enrico Glingani, AI Builder and Product Maker">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GEO Research: How AI Answer Interfaces Surface Local Businesses — Enrico Glingani">
+  <meta name="twitter:description" content="A repeatable research method measuring what ChatGPT Search, Perplexity and Gemini say about local businesses, with frozen prompts and dated evidence. By Enrico Glingani.">
+  <meta name="twitter:image" content="https://enricoglingani.com/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://enricoglingani.com/projects/geo-research/#article",
+    "headline": "GEO Research: How AI Answer Interfaces Surface Local Businesses",
+    "description": "A repeatable research method measuring what AI assistants say about local businesses, using frozen buyer prompts, dated evidence and honest status labels. Productised as a GEO audit.",
+    "author": {
+      "@type": "Person",
+      "@id": "https://enricoglingani.com/#person",
+      "name": "Enrico Glingani",
+      "url": "https://enricoglingani.com"
+    },
+    "publisher": {
+      "@type": "Person",
+      "@id": "https://enricoglingani.com/#person",
+      "name": "Enrico Glingani",
+      "url": "https://enricoglingani.com"
+    },
+    "dateModified": "2026-12-20",
+    "inLanguage": "en-GB",
+    "mainEntityOfPage": "https://enricoglingani.com/projects/geo-research/",
+    "image": "https://enricoglingani.com/og-image.png",
+    "keywords": "GEO, Generative Engine Optimisation, AI search, ChatGPT Search, Perplexity, Gemini, local business visibility, GEO audit",
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "Generative Engine Optimisation"
+      },
+      {
+        "@type": "Thing",
+        "name": "Local search"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Enrico Glingani",
+        "item": "https://enricoglingani.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Projects",
+        "item": "https://enricoglingani.com/projects/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "GEO Research: How AI Answer Interfaces Surface Local Businesses",
+        "item": "https://enricoglingani.com/projects/geo-research/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does the GEO research measure?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It measures what AI assistants currently say about a local business and its competitors when customers ask buyer questions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which AI interfaces does it test?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Public interfaces only: ChatGPT Search, Perplexity, Gemini, and Google AI features where they are available."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between a mention and a citation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A mention means the brand is named in an answer. A citation means a source URL is linked. The method codes them separately and never merges them into one opaque score."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How are the buyer prompts chosen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Six client-specific buyer questions are frozen before measurement starts, and each one is run twice per interface so results are comparable."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is the evidence recorded?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Every answer is saved with the platform, the exact date, the locale and the cited URLs, so each finding can be checked and retested."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this a product?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The method became the core of a GEO audit offered by Enrico Glingani."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root { --bg: #0a0a0a; --fg: #e8e8e8; --muted: #888; --accent: #d4d4d4; --dim: #333; --mono: 'Courier New', Courier, monospace; --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 16px; line-height: 1.65; padding: 2rem 1rem; }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--dim); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+    .topnav { display: flex; justify-content: space-between; align-items: center; }
+    .back { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); text-decoration: none; }
+    .back:hover { color: var(--fg); }
+    .notion-btn { font-family: var(--mono); font-size: 0.85rem; color: var(--accent); border: 1px solid var(--dim); padding: 0.3rem 0.7rem; border-radius: 3px; text-decoration: none; }
+    .notion-btn:hover { border-color: var(--accent); }
+    h1 { font-size: 1.8rem; margin-top: 1rem; line-height: 1.25; }
+    .subtitle { color: var(--muted); margin-top: 0.5rem; }
+    h2 { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 0.7rem; }
+    p { margin-bottom: 0.9rem; color: #cfcfcf; }
+    ul { margin: 0 0 1rem 1.2rem; color: #cfcfcf; }
+    li { margin-bottom: 0.45rem; }
+    a { color: var(--fg); }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.9rem; }
+    .tag { font-family: var(--mono); font-size: 0.65rem; color: var(--muted); border: 1px solid var(--dim); padding: 0.1rem 0.4rem; border-radius: 2px; }
+    .faq dt { font-weight: 600; margin-top: 1.1rem; }
+    .faq dd { color: #cfcfcf; margin-left: 0; }
+    .cta { display: inline-block; font-family: var(--mono); font-size: 0.85rem; color: var(--accent); border: 1px solid var(--dim); padding: 0.4rem 0.8rem; border-radius: 3px; text-decoration: none; margin-top: 0.5rem; }
+    .cta:hover { border-color: var(--accent); }
+    footer { border-top: 1px solid var(--dim); padding-top: 1.5rem; margin-top: 3rem; font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
+    footer a { color: var(--muted); text-decoration: none; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="topnav">
+      <a class="back" href="../">&larr; All projects</a>
+      <a class="notion-btn" href="https://enricolg.notion.site/Hi-I-m-Rico-1becfb41c0bb802d9e1bc65403446738" target="_blank" rel="noopener">Notion &#8599;</a>
+    </div>
+    <h1>GEO Research: How AI Answer Interfaces Surface Local Businesses</h1>
+    <p class="subtitle">A repeatable method for measuring what AI assistants say about local businesses</p>
+    <div class="tags"><span class="tag">GEO</span><span class="tag">AI search</span><span class="tag">ChatGPT Search</span><span class="tag">Perplexity</span><span class="tag">Gemini</span><span class="tag">research method</span></div>
+  </header>
+
+  <main>
+    <p>AI answer interfaces are becoming a deciding surface for local search, but almost nobody measures them rigorously. This project is a research method that does. Buyer prompts are frozen in advance and run twice per interface, and each answer is saved with its date and cited URLs. Brand mentions are kept strictly separate from source links. The method became the core of the GEO audit product.</p>
+
+    <h2>The question it answers</h2>
+    <p>For a local business, what do AI assistants currently say about them and their competitors when customers ask buyer questions? The research runs in public interfaces only, records everything with dates, and reports honest findings.</p>
+
+    <h2>How the method works</h2>
+    <ul>
+      <li><strong>Fixed buyer prompts.</strong> Six client-specific questions are frozen before measurement and run twice per interface.</li>
+      <li><strong>Public interfaces only.</strong> ChatGPT Search, Perplexity, Gemini, and Google AI features where available.</li>
+      <li><strong>Dated evidence.</strong> Every answer is saved with platform, exact date, locale, and cited URLs.</li>
+      <li><strong>Mention vs citation.</strong> Coded separately, never merged into an opaque score.</li>
+      <li><strong>Honest limits.</strong> Limitations and a retest plan are included, with no overclaimed findings.</li>
+    </ul>
+
+    <h2>What a study reports</h2>
+    <ul>
+      <li>Whether the business is mentioned, and whether it is cited, on each interface</li>
+      <li>Factual errors in what the assistants say about the business</li>
+      <li>Which competitors appear in the same answers</li>
+      <li>Which platforms actually return an answer for the business&rsquo;s market</li>
+    </ul>
+
+    <h2>Related</h2>
+    <p>This is project 9 of 14 on the <a href="../">projects page</a>. The same research feeds the PeakRanks SEO &amp; GEO audit work. The skills involved are prompt engineering, API integration and testing, SEO, data analysis and market research.</p>
+    <a class="cta" href="https://app.notion.com/p/435cfb41c0bb8174b5abd08b76aaf164" target="_blank" rel="noopener">Read the Notion write-up &#8599;</a>
+
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What does the GEO research measure?</dt>
+      <dd>It measures what AI assistants currently say about a local business and its competitors when customers ask buyer questions.</dd>
+      <dt>Which AI interfaces does it test?</dt>
+      <dd>Public interfaces only: ChatGPT Search, Perplexity, Gemini, and Google AI features where they are available.</dd>
+      <dt>What is the difference between a mention and a citation?</dt>
+      <dd>A mention means the brand is named in an answer. A citation means a source URL is linked. The method codes them separately and never merges them into one opaque score.</dd>
+      <dt>How are the buyer prompts chosen?</dt>
+      <dd>Six client-specific buyer questions are frozen before measurement starts, and each one is run twice per interface so results are comparable.</dd>
+      <dt>How is the evidence recorded?</dt>
+      <dd>Every answer is saved with the platform, the exact date, the locale and the cited URLs, so each finding can be checked and retested.</dd>
+      <dt>Is this a product?</dt>
+      <dd>Yes. The method became the core of a GEO audit offered by Enrico Glingani.</dd>
+    </dl>
+  </main>
+
+  <footer>
+    <a href="https://enricoglingani.com/">&larr; Enrico Glingani</a> &middot; <a href="../">All projects</a> &middot; Last updated: December 2026
+  </footer>
+</div>
+</body>
+</html>

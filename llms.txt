@@ -16,18 +16,18 @@ He studied at the University of Westminster (2020–2023) and is fluent in Engli
 
 1. **Beefeater Global Campaign** — Data-driven market research and campaign analysis for Beefeater Gin's global "Spirit of London" campaign (marketing analytics, social listening, Brandwatch, GA4)
 2. **The Cozy Newsletter** — Automated AI newsletter production system (content, newsletter, AI automation)
-3. **Password Generator** — Developer security utility tool
+3. **Password Generator** — free, secure password generator web app (https://enricoglingani.com/projects/password-generator/)
 4. **Kali AI Exploits** — Cybersecurity AI system using Kali Linux (AI, penetration testing)
 5. **Hermes AI DM** — AI agent for direct message outreach automation
 6. **Amazon Seller Policy Bot** — AI bot for Amazon seller compliance and policy queries (e-commerce)
 7. **AI Product Launch** — Automated AI-driven product launch system
 8. **LinkedIn Outreach Agent** — AI-powered LinkedIn outreach and lead automation
-9. **GEO Generative Engine Optimisation** — AI tooling for GEO and AI search visibility
+9. **GEO Research** — repeatable method measuring what ChatGPT Search, Perplexity and Gemini say about local businesses, productised as a GEO audit (https://enricoglingani.com/projects/geo-research/)
 10. **Lead Generation AI** — AI agent for automated sales lead generation
 11. **SEO Content Agent** — Automated SEO content production AI pipeline
 12. **TikTok Course of Action Agent** — TikTok automation agent with decision-flow intelligence
 13. **TikTok AI Seller Resolution** — AI system for TikTok e-commerce seller dispute resolution
-14. **Cyber Sentinel** — AI-curated cybersecurity newsletter on Beehiiv (https://cyber-sentinel-newsletter.beehiiv.com/)
+14. **Cyber Sentinel** — cybersecurity newsletter on where AI and cybersecurity collide, on Beehiiv (https://enricoglingani.com/projects/cyber-sentinel/)
 
 ## Expertise & Stack
 
