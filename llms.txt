@@ -1,7 +1,7 @@
 # Enrico Glingani — AI Builder & Product Maker
 
 > UK-based AI builder and product maker who has shipped 13 AI and automation products.
-> Italian-born, multilingual (English, Italian, Portuguese, Spanish).
+> Multilingual (English, Italian, Portuguese, Spanish).
 > Specialises in n8n, Claude API, TikTok automation systems, and AI agents.
 
 ## Who is Enrico Glingani?
@@ -30,9 +30,8 @@ He studied at the University of Westminster (2020–2023) and is fluent in Engli
 
 ## Expertise & Stack
 
-- **AI Frameworks**: Claude API, OpenAI API, LLM fine-tuning, RAG pipelines, AI agents
-- **Automation**: n8n, Make (Integromat), Zapier, GitHub Actions
-- **Languages**: Python, JavaScript
+- **Stack**: Hermes, Claude, Codex, Linux, Python, n8n
+- **AI**: LLM fine-tuning, RAG pipelines, AI agents
 - **Platforms**: TikTok automation, LinkedIn automation, TikTok Shop seller tools, Notion API
 - **Business**: GEO, SEO, digital marketing, product development, lead generation
 
