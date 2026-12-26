@@ -15,14 +15,14 @@ He studied at the University of Westminster (2020–2023) and is fluent in Engli
 ## Projects
 
 1. **Beefeater Global Campaign** — Data-driven market research and campaign analysis for Beefeater Gin's global "Spirit of London" campaign (marketing analytics, social listening, Brandwatch, GA4)
-2. **Password Generator** — free, secure password generator web app (https://enricoglingani.com/projects/password-generator/)
+2. **Cyber Sentinel – Alt Code Password Generator** — free, secure password generator web app (https://enricoglingani.com/projects/password-generator/)
 3. **Cyber Sentinel – Kali Support Chatbot** — Kali Linux support chatbot built with Google AI Studio (cybersecurity, prompt engineering)
 4. **Hermes: Personal AI Agent Infrastructure** — personal AI agent running on a self-managed VPS, reached over Telegram, Discord and SSH
 5. **TikTok — Seller-Policy Breach Automation** — internal AI workflow that classifies TikTok Shop seller-policy violations and delivers guidance
 6. **AI-First App Launch Playbook** — framework distilled from about 80 solopreneur app-launch testimonies
 7. **LinkedIn Content Automation Engine** — turns YouTube and RSS sources into LinkedIn posts, with human approval before publishing
-8. **GEO Research** — repeatable method measuring what ChatGPT Search, Perplexity and Gemini say about local businesses, productised as a GEO audit (https://enricoglingani.com/projects/geo-research/)
-9. **Lead Generation AI** — AI agent for automated sales lead generation
+8. **GEO Research – How AI Answer Interfaces Surface Local Businesses** — repeatable method measuring what ChatGPT Search, Perplexity and Gemini say about local businesses, productised as a GEO audit (https://enricoglingani.com/projects/geo-research/)
+9. **PeakRanks – Lead Generation & Outreach Automation** — automated cold-outreach pipeline with A/B testing and follow-ups
 10. **PeakRanks – Local SEO & GEO Audit Business** — productised SEO and GEO audits for UK small businesses (https://peakranks.co.uk)
 11. **TikTok Course of Action Agent** — TikTok automation agent with decision-flow intelligence
 12. **TikTok AI Seller Resolution** — AI system for TikTok e-commerce seller dispute resolution

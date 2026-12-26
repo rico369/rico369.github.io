@@ -15,8 +15,8 @@ A clean and simple password generator built with React and TypeScript. Perfect f
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/react-password-generator.git
-   cd react-password-generator
+   git clone https://github.com/rico369/rico369.github.io.git
+   cd rico369.github.io/projects/password-generator
    ```
 
 2. Install dependencies:
@@ -28,6 +28,7 @@ A clean and simple password generator built with React and TypeScript. Perfect f
    ```bash
    npm run dev
    ```
+   Then open the `/app.html` path on the address Vite prints (usually http://localhost:5173/app.html).
 
 4. Build for production:
    ```bash
