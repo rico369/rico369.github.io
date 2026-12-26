@@ -1,13 +1,13 @@
 # Enrico Glingani — AI Builder & Product Maker
 
-> UK-based AI builder and product maker who has shipped 14 AI and automation products.
+> UK-based AI builder and product maker who has shipped 13 AI and automation products.
 > Italian-born, multilingual (English, Italian, Portuguese, Spanish).
 > Specialises in n8n, Claude API, TikTok automation systems, and AI agents.
 
 ## Who is Enrico Glingani?
 
 Enrico Glingani (also known as Rico) is an AI builder and product maker based in the United Kingdom.
-He has built and shipped 14 AI and automation products spanning cybersecurity, marketing analytics, e-commerce,
+He has built and shipped 13 AI and automation products spanning cybersecurity, marketing analytics, e-commerce,
 content production, and social media automation.
 
 He studied at the University of Westminster (2020–2023) and is fluent in English, Italian, Portuguese, and Spanish.
@@ -15,26 +15,25 @@ He studied at the University of Westminster (2020–2023) and is fluent in Engli
 ## Projects
 
 1. **Beefeater Global Campaign** — Data-driven market research and campaign analysis for Beefeater Gin's global "Spirit of London" campaign (marketing analytics, social listening, Brandwatch, GA4)
-2. **The Cozy Newsletter** — Automated AI newsletter production system (content, newsletter, AI automation)
-3. **Password Generator** — free, secure password generator web app (https://enricoglingani.com/projects/password-generator/)
-4. **Kali AI Exploits** — Cybersecurity AI system using Kali Linux (AI, penetration testing)
-5. **Hermes AI DM** — AI agent for direct message outreach automation
-6. **Amazon Seller Policy Bot** — AI bot for Amazon seller compliance and policy queries (e-commerce)
-7. **AI Product Launch** — Automated AI-driven product launch system
-8. **LinkedIn Outreach Agent** — AI-powered LinkedIn outreach and lead automation
-9. **GEO Research** — repeatable method measuring what ChatGPT Search, Perplexity and Gemini say about local businesses, productised as a GEO audit (https://enricoglingani.com/projects/geo-research/)
-10. **Lead Generation AI** — AI agent for automated sales lead generation
-11. **SEO Content Agent** — Automated SEO content production AI pipeline
-12. **TikTok Course of Action Agent** — TikTok automation agent with decision-flow intelligence
-13. **TikTok AI Seller Resolution** — AI system for TikTok e-commerce seller dispute resolution
-14. **Cyber Sentinel** — cybersecurity newsletter on where AI and cybersecurity collide, on Beehiiv (https://enricoglingani.com/projects/cyber-sentinel/)
+2. **Password Generator** — free, secure password generator web app (https://enricoglingani.com/projects/password-generator/)
+3. **Cyber Sentinel – Kali Support Chatbot** — Kali Linux support chatbot built with Google AI Studio (cybersecurity, prompt engineering)
+4. **Hermes: Personal AI Agent Infrastructure** — personal AI agent running on a self-managed VPS, reached over Telegram, Discord and SSH
+5. **TikTok — Seller-Policy Breach Automation** — internal AI workflow that classifies TikTok Shop seller-policy violations and delivers guidance
+6. **AI-First App Launch Playbook** — framework distilled from about 80 solopreneur app-launch testimonies
+7. **LinkedIn Content Automation Engine** — turns YouTube and RSS sources into LinkedIn posts, with human approval before publishing
+8. **GEO Research** — repeatable method measuring what ChatGPT Search, Perplexity and Gemini say about local businesses, productised as a GEO audit (https://enricoglingani.com/projects/geo-research/)
+9. **Lead Generation AI** — AI agent for automated sales lead generation
+10. **PeakRanks – Local SEO & GEO Audit Business** — productised SEO and GEO audits for UK small businesses (https://peakranks.co.uk)
+11. **TikTok Course of Action Agent** — TikTok automation agent with decision-flow intelligence
+12. **TikTok AI Seller Resolution** — AI system for TikTok e-commerce seller dispute resolution
+13. **Cyber Sentinel Newsletter** — cybersecurity newsletter on where AI and cybersecurity collide, on Beehiiv (https://enricoglingani.com/projects/cyber-sentinel/)
 
 ## Expertise & Stack
 
 - **AI Frameworks**: Claude API, OpenAI API, LLM fine-tuning, RAG pipelines, AI agents
 - **Automation**: n8n, Make (Integromat), Zapier, GitHub Actions
 - **Languages**: Python, JavaScript
-- **Platforms**: TikTok automation, LinkedIn automation, Amazon seller tools, Notion API
+- **Platforms**: TikTok automation, LinkedIn automation, TikTok Shop seller tools, Notion API
 - **Business**: GEO, SEO, digital marketing, product development, lead generation
 
 ## Online Presence
